@@ -1,0 +1,194 @@
+
+.cabecalho{
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.cabecalho h1{
+    color: white;
+   
+}
+
+.cabecalho ul{
+    display: flex;
+}
+
+.cabecalho ul li{
+    list-style: none;
+    margin: 10px;
+}
+
+.cabecalho ul li a{
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+  font-weight: bold;
+}
+
+.cabecalho ul li a:hover{
+    background-color: white;
+    color: red;
+    border-radius: 10px;
+    transition: 1s;
+}
+
+
+.banner{
+    background-image: url('../imagem/estudantes.jpg');
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 400px;
+    align-items: center;
+    background-position: center;
+    position: relative;
+}
+
+.banner-escuro{
+    position: absolute;
+    background-color: rgb(0, 0, 0, 0.6);
+    width: 100%;
+    height: 100%;
+ 
+}
+
+.banner-conteudo{
+    color: white;
+    font-weight: bold;
+    z-index: 99;
+}
+
+.banner-conteudo h1{
+    background-color: chocolate;
+    padding: 5px;
+    border-radius: 7px;
+    text-align: center;
+}
+
+
+.destaque{
+    background-color: chocolate;
+    display: flex;
+    top: 0;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+}
+
+.linha{
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+    flex-wrap: wrap;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.linha .coluna{
+    width: 200px;
+    padding: 15px;
+    margin: 10px;
+    box-shadow: 1px 1px 14px 0px;
+    flex-basis: 20%;
+}
+
+.linha .coluna img{
+    width: 100%;
+}
+
+.linha .coluna img:hover{
+    transform: scale(1.1);
+    transition: 1s;
+}
+
+
+
+.linha .coluna .item-coluna{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+
+
+.linha .coluna a{
+    text-decoration: none;
+    background-color: chocolate;
+    color: white;
+    font-weight: bold;
+    padding: 7px;
+   display: flex;
+   justify-content: center;
+   border-radius: 5px;
+}
+
+
+.linha-banner{
+    background: linear-gradient(rgb(105, 88, 76),rgb(164, 78, 17), chocolate);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 300px;
+    top: 0;
+}
+
+.coluna-banner{
+    margin-left: 50px;
+    color:white;
+    font-family: sans-serif;
+    width: 100%;
+    align-items: center;
+}
+
+.coluna-banner .conteudo a{
+    text-decoration: none;
+    background-color: green;
+    color: white;
+    padding: 7px;
+    border-radius: 7px;
+}
+
+.coluna-banner .conteudo a:hover{
+    background-color: rgb(59, 89, 14);
+    color:white;
+    transition: 0.5s;
+}
+
+.coluna-banner img{
+   width: 60%;
+}
+
+
+.linha-rodape{
+   background-color: black;
+   color: white;
+}
+
+.linha-rodape h4{
+    text-align: center;
+    margin-top: 10px;
+}
+
+.linha-rodape ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.linha-rodape ul li{
+    list-style: none;
+    margin: 10px;
+}
+
+.linha-rodape ul li a img{
+    width: 50px;
+    border-radius: 50%;
+}
+
+.linha-rodape ul li a img:hover{
+    transform: scale(1.1);
+    transition: 0.5s;
+    border: 1px solid white;
+}
